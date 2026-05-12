@@ -1,0 +1,10 @@
+# Changelog
+
+- All notable changes to this project will be documented in this file.
+
+
+
+### Added
+## [0.0.1] - 12-05-2026
+
+-First version added release for the C++ Introduction branch, added initial files
